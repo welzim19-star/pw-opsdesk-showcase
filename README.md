@@ -6,14 +6,13 @@
 
 [![Platform](https://img.shields.io/badge/Platform-B2B%20Enterprise%20SaaS-blue.svg)](https://github.com/PW-SYSTEM)
 [![Architecture](https://img.shields.io/badge/Architecture-Event--Driven%20%2F%20Socket.io-orange.svg)](https://socket.io/)
-[![Standard](https://img.shields.io/badge/Standard-Cherwell%20ITSM%20Compliant-brightgreen.svg)](https://www.ivanti.com)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-pw--opsdesk--showcase.onrender.com-00C7B7?logo=render&logoColor=white)](https://pw-opsdesk-showcase.onrender.com)
 [![Organization](https://img.shields.io/badge/Organization-PW--SYSTEM-black.svg)](https://github.com/PW-SYSTEM)
 [![Status](https://img.shields.io/badge/Proprietary-Commercial%20B2B-red.svg)](https://github.com/PW-SYSTEM)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/welzim19-star/pw-opsdesk-showcase)
 
 > **Architectural Showcase & System Design Specification.**  
-> Central command desk for mission-critical operations, field service inspection, and biometric auditing developed for public agencies and enterprise telecom/CCTV infrastructure.  
+> Central command desk for field operations, field service inspection, and biometric auditing developed for public agencies and enterprise telecom/CCTV infrastructure.  
 > *Developed and maintained by [PW-SYSTEM](https://github.com/PW-SYSTEM).*
 
 ---
@@ -138,18 +137,6 @@ Every simulated step executes through the **real integration transport layer** (
 
 ### 3. Biometric & Forensic Audit Trail
 - Each field action is sealed with GPS coordinate triangulation, device hardware fingerprint, and cryptographic hash timestamp preventing retroactive report tampering.
-
----
-
-## 📊 Technical Specifications & Throughput SLA
-
-| Parameter | Specification / Benchmark |
-| :--- | :--- |
-| **Event Throughput** | **> 12,000 messages/sec** (Socket.io Cluster) |
-| **Average Dispatch Latency** | **< 38 ms** (Standard 4G LTE Network) |
-| **Data Persistence** | SQLite WAL Mode with ACID Atomic Transactions |
-| **Technical Report Generation** | Async PDFKit in < 450ms per report with forensic photos |
-| **ITSM Integration** | HaloITSM REST API v2 (Bidirectional Webhooks) |
 
 ---
 
