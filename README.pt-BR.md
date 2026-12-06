@@ -6,14 +6,13 @@
 
 [![Plataforma](https://img.shields.io/badge/Plataforma-B2B%20Enterprise%20SaaS-blue.svg)](https://github.com/PW-SYSTEM)
 [![Arquitetura](https://img.shields.io/badge/Arquitetura-Orientada%20a%20Eventos%20%2F%20Socket.io-orange.svg)](https://socket.io/)
-[![Padrão](https://img.shields.io/badge/Padr%C3%A3o-Compat%C3%ADvel%20Cherwell%20ITSM-brightgreen.svg)](https://www.ivanti.com)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-pw--opsdesk--showcase.onrender.com-00C7B7?logo=render&logoColor=white)](https://pw-opsdesk-showcase.onrender.com)
 [![Organização](https://img.shields.io/badge/Organiza%C3%A7%C3%A3o-PW--SYSTEM-black.svg)](https://github.com/PW-SYSTEM)
 [![Status](https://img.shields.io/badge/Propriet%C3%A1rio-Comercial%20B2B-red.svg)](https://github.com/PW-SYSTEM)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/welzim19-star/pw-opsdesk-showcase)
 
 > **Vitrine Arquitetural & Especificação de Design de Sistemas.**  
-> Central de comando para operações de missão crítica, inspeção técnica em campo e auditoria biométrica pericial desenvolvida para concessionárias, órgãos públicos e infraestrutura de telecomunicações/CFTV.  
+> Central de comando para operações de campo, inspeção técnica em campo e auditoria biométrica pericial desenvolvida para concessionárias, órgãos públicos e infraestrutura de telecomunicações/CFTV.  
 > *Desenvolvido e mantido por [PW-SYSTEM](https://github.com/PW-SYSTEM).*
 
 ---
@@ -138,18 +137,6 @@ Cada ação do simulador trafega pelos **adaptadores reais de integração** (`E
 
 ### 3. Trilha de Auditoria Pericial & Biométrica
 - Cada registro de campo é selado com triangulação de coordenadas geográficas, impressão digital do dispositivo (*hardware fingerprint*) e carimbo de tempo com hash criptográfico, impossibilitando adulterações retroativas.
-
----
-
-## 📊 Especificações Técnicas & SLA de Vazão
-
-| Parâmetro | Especificação / Benchmark |
-| :--- | :--- |
-| **Vazão de Eventos (Throughput)** | **> 12.000 mensagens/segundo** (Cluster Socket.io) |
-| **Latência Média de Despacho** | **< 38 ms** (Rede móvel 4G LTE padrão) |
-| **Persistência de Dados** | SQLite Modo WAL com transações atômicas ACID |
-| **Geração de Laudos Técnicos** | PDFKit assíncrono em < 450ms por laudo com fotos periciais |
-| **Integração ITSM** | HaloITSM REST API v2 (Webhooks bidirecionais) |
 
 ---
 
